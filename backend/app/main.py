@@ -7,13 +7,16 @@
 from __future__ import annotations
 from typing import Any
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 
 from app.config import settings
 from app.routers import ROUTERS
+from app.routers import image_vault as image_vault_router
 from app.services import service_for
 from app.store import store
+from app.image_vault.service import VaultError
 
 app = FastAPI(title="考古发掘资料管理系统", version="1.0.0")
 
@@ -24,6 +27,18 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.exception_handler(VaultError)
+async def vault_error_handler(_request: Request, exc: VaultError) -> JSONResponse:
+    """图像换库核验领域错误统一返回结构化 JSON（含碰撞候选等证据）。"""
+    return JSONResponse(
+        status_code=exc.status,
+        content={"ok": False, "code": exc.code, "message": str(exc), **exc.extra},
+    )
+
+
+app.include_router(image_vault_router.router)
 
 
 @app.get("/api/health")

@@ -1,0 +1,3 @@
+new_rel_path,file_name,feature_code,archive_no,sha256,bytes,ingested_at,origin_workstation,note
+FEAT-6621/IMG-6620.png,IMG-6620.png,FEAT-6621,IMG-6621,32eb8202df7459e97b021dc9477b0eea773d28a7b63044aac5234ae4e19666b6,551,2026-11-20 09:12:00,ws-archaeo-02,新库已收录的另一遗迹同名图
+FEAT-6622/IMG-6622.png,IMG-6622.png,FEAT-6622,IMG-6622,cddff83e43bffe83b074e59ada448c6ff13f961006fe99ff586afd0815599ac8,551,2026-11-21 14:05:00,ws-archaeo-01,新库常规件

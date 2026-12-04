@@ -1,0 +1,5 @@
+archive_no,feature_code,feature_name,file_name,abs_path,sha256,bytes,width,height,image_kind,case_role,archive_state,scanned_at,operator,remark
+IMG-6620,FEAT-6620,6620号遗迹·窑址操作面,IMG-6620.png,/ws-archaeo-01/old_photo_library/FEAT-6620/IMG-6620.png,0a84fa06ceaa14f39f3e5ca04aac75c9e2f509dff1893d80e6bf4ad0419d9a05,556,192,144,旧库扫描件,chronology_primary,在用·编年表已领用,2026-03-11 10:24:00,摄影师P,编年表编排 FEAT-6620 年表领用的主扫描；换库迁移基准原件
+IMG-6619,FEAT-6620,6620号遗迹·窑址操作面,IMG-6619.png,/ws-archaeo-01/old_photo_library/FEAT-6620/IMG-6619.png,c8ed898e37a16ee8920ee3ffffddef6162acb91333d38667104f86168bf73ec7,551,192,144,旧件扫描,repair_pending,待修·表面霉斑,2026-02-18 15:02:00,摄影师P,待修旧件，修复队列编号 FIX-IMG-6619；案卷取图须可回查
+IMG-6621,FEAT-6621,6621号遗迹·灰坑,IMG-6620.png,/ws-archaeo-02/old_photo_library/FEAT-6621/IMG-6620.png,32eb8202df7459e97b021dc9477b0eea773d28a7b63044aac5234ae4e19666b6,551,192,144,旧库扫描件,normal,在用,2026-03-12 09:40:00,摄影师Q,另一遗迹（FEAT-6621）的同名文件；归档号 IMG-6621，禁止按文件名兜底
+IMG-6622,FEAT-6622,6622号遗迹·柱洞群,IMG-6622.png,/ws-archaeo-01/old_photo_library/FEAT-6622/IMG-6622.png,cddff83e43bffe83b074e59ada448c6ff13f961006fe99ff586afd0815599ac8,551,192,144,旧库扫描件,normal,已整理,2026-03-15 11:10:00,摄影师R,常规归档照片
